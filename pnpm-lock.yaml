@@ -69,6 +69,9 @@ importers:
       '@camttools/camt-profiles':
         specifier: workspace:*
         version: link:../../packages/camt-profiles
+      '@camttools/camt-transform':
+        specifier: workspace:*
+        version: link:../../packages/camt-transform
       '@camttools/camt-validation':
         specifier: workspace:*
         version: link:../../packages/camt-validation
@@ -116,6 +119,15 @@ importers:
         version: link:../secure-ingestion
 
   packages/camt-profiles: {}
+
+  packages/camt-transform:
+    dependencies:
+      '@camttools/camt-model':
+        specifier: workspace:*
+        version: link:../camt-model
+      '@camttools/secure-ingestion':
+        specifier: workspace:*
+        version: link:../secure-ingestion
 
   packages/camt-validation:
     dependencies:
