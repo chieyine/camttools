@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { guides, reviewedDate } from "../../lib/content";
+export const metadata={title:"CAMT Guides",description:"Reviewed practical guides for viewing, validating, reconciling, exporting, anonymising, redacting, and repairing CAMT files.",alternates:{canonical:"/guides"}};
+export default function GuidesPage(){return <section className="page-shell"><p className="eyebrow">Guide library · reviewed {reviewedDate}</p><h1>CAMT guides</h1><p className="lede">Practical explanations tied to working, evidence-bounded tools. No page substitutes a nearby schema version or invents bank compatibility.</p><div className="card-grid guide-grid">{guides.map(guide=><article className="card" key={guide.slug}><p className="status">Guide</p><h2><Link href={`/guides/${guide.slug}`}>{guide.title}</Link></h2><p>{guide.description}</p></article>)}</div></section>}

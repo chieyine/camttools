@@ -1,0 +1,46 @@
+name: Production release verification
+
+on:
+  push:
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-and-package:
+    runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_SITE_URL: https://camttools.com
+      NEXT_PUBLIC_WORKSPACE_URL: https://app.camttools.com
+      NEXT_PUBLIC_RELEASE_VERSION: ${{ github.ref_name }}
+      NEXT_PUBLIC_BUILD_COMMIT: ${{ github.sha }}
+      NEXT_PUBLIC_SCHEMA_REGISTRY_VERSION: phase-1
+      NEXT_PUBLIC_RELEASE_CHANNEL: stable
+      RELEASE_VERSION: ${{ github.ref_name }}
+      BUILD_COMMIT: ${{ github.sha }}
+      RELEASE_CHANNEL: stable
+      VITE_PUBLIC_SITE_ORIGIN: https://camttools.com
+      VITE_RELEASE_VERSION: ${{ github.ref_name }}
+      VITE_BUILD_COMMIT: ${{ github.sha }}
+      VITE_SCHEMA_REGISTRY_VERSION: phase-1
+      VITE_RELEASE_CHANNEL: stable
+      VITE_WORKSPACE_MODE: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.24.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.14.0
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: mkdir -p release-artifacts && printf '%s\n' '{"version":"'"$RELEASE_VERSION"'","commit":"'"$BUILD_COMMIT"'","schemaRegistry":"'"$VITE_SCHEMA_REGISTRY_VERSION"'","channel":"'"$RELEASE_CHANNEL"'"}' > release-artifacts/release.json
+      - run: tar -czf release-artifacts/camttools-${RELEASE_VERSION}.tar.gz apps/site/.next apps/workspace/dist release-artifacts/release.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: camttools-${{ github.ref_name }}
+          path: release-artifacts

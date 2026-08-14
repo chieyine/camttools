@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.054.001.14"><BkToCstmrDbtCdtNtfctn><GrpHdr><MsgId>GOLDEN-054</MsgId></GrpHdr><Ntfctn><Id>NOTIFICATION-1</Id><Acct><Id><IBAN>GB29NWBK60161331926819</IBAN></Id><Ccy>GBP</Ccy></Acct></Ntfctn></BkToCstmrDbtCdtNtfctn></Document>

@@ -1,0 +1,16 @@
+{
+  "format": "camttools-synthetic-fixture-manifest",
+  "formatVersion": 1,
+  "reviewed": "2026-08-14",
+  "disclosure": "All identifiers and financial values are invented. Files under valid/ are parser/model fixtures, not claims of exact XSD validity until reviewed schemas are pinned.",
+  "fixtures": [
+    { "path": "valid/minimal-camt052-v08.xml", "class": "supported-minimal", "expected": "accepted", "covers": ["camt.052.001.08", "account-report root"] },
+    { "path": "valid/minimal-camt053-v14.xml", "class": "supported-minimal", "expected": "accepted", "covers": ["camt.053.001.14", "statement root"] },
+    { "path": "valid/minimal-camt054-v14.xml", "class": "supported-minimal", "expected": "accepted", "covers": ["camt.054.001.14", "notification root"] },
+    { "path": "valid/golden-camt053-v14.xml", "class": "canonical-golden", "expected": "accepted", "covers": ["exact decimals", "debit/reversal", "balances", "two transaction details", "references", "parties", "agents", "remittance", "unknown extensions", "supplementary data"] },
+    { "path": "invalid/apphdr-mismatch.xml", "class": "identity-invalid", "expected": "rejected", "covers": ["AppHdr/document message mismatch"] },
+    { "path": "adversarial/namespace-spoof.xml", "class": "security-adversarial", "expected": "rejected", "covers": ["lookalike namespace"] },
+    { "path": "adversarial/xinclude.xml", "class": "security-adversarial", "expected": "rejected", "covers": ["XInclude"] },
+    { "path": "adversarial/xxe.xml", "class": "security-adversarial", "expected": "rejected", "covers": ["DOCTYPE", "external entity"] }
+  ]
+}

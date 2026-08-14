@@ -1,0 +1,4 @@
+Contact: mailto:security@camttools.com
+Policy: https://camttools.com/security
+Preferred-Languages: en
+Canonical: https://camttools.com/.well-known/security.txt

@@ -1,0 +1,20 @@
+{
+  "name": "@camttools/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "camttools": "./src/cli.ts" },
+  "exports": "./src/index.ts",
+  "scripts": {
+    "build": "../../node_modules/.bin/tsc --noEmit",
+    "lint": "../../node_modules/.bin/tsc --noEmit",
+    "typecheck": "../../node_modules/.bin/tsc --noEmit",
+    "test": "../../node_modules/.bin/vitest run"
+  },
+  "dependencies": {
+    "@camttools/camt-export": "workspace:*",
+    "@camttools/camt-model": "workspace:*",
+    "@camttools/camt-transform": "workspace:*",
+    "@camttools/camt-validation": "workspace:*"
+  }
+}

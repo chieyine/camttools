@@ -1,0 +1,6 @@
+.seed-field { color: #526d65; display: grid; font-size: .75rem; font-weight: 800; gap: .4rem; margin: 1rem 0; text-transform: uppercase; }
+.seed-field input { background: white; border: 1px solid #9dbcb3; border-radius: .6rem; color: #092c26; max-width: 32rem; padding: .7rem; }
+.privacy-choice { align-items: flex-start; display: inline-flex; gap: .55rem; margin: .6rem 1rem .6rem 0; max-width: 20rem; vertical-align: top; }
+.privacy-choice span,.privacy-choice small { display: block; }.privacy-choice small { color: #60766f; margin-top: .2rem; }
+.warning-copy { background: #fff8e8; border-left: 4px solid #c18820; color: #684b13; margin-top: 1rem; padding: .8rem; }
+.change-preview { list-style: none; max-height: 22rem; overflow: auto; padding: 0; }.change-preview li { border-bottom: 1px solid #c8ddd6; display: grid; gap: .2rem; padding: .7rem 0; }.change-preview small { color: #60766f; overflow-wrap: anywhere; }

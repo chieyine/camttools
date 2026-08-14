@@ -1,0 +1,24 @@
+{
+  "name": "@camttools/site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node node_modules/next/dist/bin/next build",
+    "dev": "node node_modules/next/dist/bin/next dev --port 3000",
+    "lint": "../../node_modules/.bin/tsc --noEmit",
+    "start": "node node_modules/next/dist/bin/next start --port 3000",
+    "typecheck": "../../node_modules/.bin/tsc --noEmit",
+    "test": "../../node_modules/.bin/vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@camttools/tool-registry": "workspace:*",
+    "next": "16.2.11",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3"
+  }
+}

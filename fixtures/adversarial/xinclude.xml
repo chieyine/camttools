@@ -1,0 +1,4 @@
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.14" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <BkToCstmrStmt/>
+  <xi:include href="https://example.invalid/synthetic.xml"/>
+</Document>

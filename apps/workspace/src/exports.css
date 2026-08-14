@@ -1,0 +1,9 @@
+.export-grid { display: grid; gap: .8rem; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1rem; }
+.export-grid article { background: #eaf7f2; border: 1px solid #bad8ce; border-radius: .8rem; padding: 1rem; }
+.export-grid h4 { margin: .1rem 0 .6rem; }
+.export-grid p { color: #526d65; min-height: 2.5rem; }
+.export-grid button { background: #0c735f; border: 0; border-radius: 99px; color: white; font-weight: 800; padding: .65rem .9rem; }
+.export-grid label { display: block; font-size: .75rem; font-weight: 800; margin: .6rem 0; }
+.export-grid input { background: white; border: 1px solid #9dbcb3; border-radius: .4rem; color: #092c26; margin-left: .4rem; padding: .35rem; width: 4rem; }
+@media (max-width: 760px) { .export-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .export-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,6 @@
+import type { ViewerSummary } from "../viewer-contract";
+
+export function DuplicatesView({ summary, onSource }: { readonly summary: ViewerSummary; readonly onSource: (path: string) => void }) {
+  const findings = summary.validation.findings.filter(({ layer, code }) => layer === "duplicates" || code.startsWith("DUP"));
+  return <section className="card"><p className="eyebrow">Evidence, not deletion</p><h3>Duplicate transaction finder</h3><p className="hint">Candidates are reported for review. Same amount and date alone never trigger automatic deletion, and the original document is not changed.</p>{findings.length === 0 ? <p className="empty">No duplicate candidate was identified by the current evidence rules.</p> : <ul className="diagnostics">{findings.map((finding, index) => <li data-severity={finding.severity} key={`${finding.code}-${index}`}><div><strong>{finding.code}</strong><span>{finding.severity}</span></div><p>{finding.message}</p>{finding.evidence?.length ? <p className="evidence">Evidence: {finding.evidence.join(" · ")}</p> : null}{finding.sourcePath ? <button className="text-button" type="button" onClick={() => onSource(finding.sourcePath!)}>View candidate source</button> : null}</li>)}</ul>}</section>;
+}

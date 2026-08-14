@@ -1,0 +1,4 @@
+<Envelope xmlns:h="urn:iso:std:iso:20022:tech:xsd:head.001.001.03">
+  <h:AppHdr><h:MsgDefIdr>camt.052.001.14</h:MsgDefIdr></h:AppHdr>
+  <Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.14"><BkToCstmrStmt/></Document>
+</Envelope>

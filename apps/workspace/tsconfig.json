@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "jsx": "react-jsx",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "types": ["vite/client"],
+    "paths": {
+      "@camttools/camt-model": ["../../packages/camt-model/src/index.ts"],
+      "@camttools/camt-validation": ["../../packages/camt-validation/src/index.ts"],
+      "@camttools/camt-export": ["../../packages/camt-export/src/index.ts"],
+      "@camttools/camt-transform": ["../../packages/camt-transform/src/index.ts"],
+      "@camttools/runtime-config": ["../../packages/runtime-config/src/index.ts"],
+      "@camttools/schema-registry": ["../../packages/schema-registry/src/index.ts"],
+      "@camttools/secure-ingestion": ["../../packages/secure-ingestion/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "vite.config.ts", "tests/**/*.ts"]
+}

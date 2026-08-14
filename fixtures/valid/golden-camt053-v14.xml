@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.14">
+  <BkToCstmrStmt>
+    <GrpHdr><MsgId>GOLDEN-053</MsgId><CreDtTm>2026-08-12T12:30:00+01:00</CreDtTm></GrpHdr>
+    <Stmt>
+      <Id>STATEMENT-1</Id><ElctrncSeqNb>0007</ElctrncSeqNb><CreDtTm>2026-08-12T12:30:00+01:00</CreDtTm>
+      <Acct><Id><IBAN>DE02120300000000202051</IBAN></Id><Ccy>EUR</Ccy><Nm>Synthetic account</Nm><Svcr><FinInstnId><BICFI>BYLADEM1001</BICFI></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">00100.2300</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-08-11</Dt></Dt><SyntheticBalanceExtension>kept</SyntheticBalanceExtension></Bal>
+      <Ntry>
+        <NtryRef>ENTRY-1</NtryRef><Amt Ccy="EUR">12.3400</Amt><CdtDbtInd>DBIT</CdtDbtInd><RvslInd>true</RvslInd><Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-08-12</Dt></BookgDt><ValDt><DtTm>2026-08-12T09:45:00-04:00</DtTm></ValDt><AcctSvcrRef>0000123</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls><Btch><NbOfTxs>2</NbOfTxs></Btch>
+          <TxDtls><Refs><InstrId>INSTR-1</InstrId><EndToEndId>NOTPROVIDED</EndToEndId><TxId>TX-1</TxId></Refs><Amt Ccy="EUR">5.0000</Amt><RltdPties><Dbtr><Pty><Nm>Alpha</Nm></Pty></Dbtr></RltdPties><RmtInf><Ustrd>Invoice 1</Ustrd></RmtInf><SyntheticTxExtension code="x">unknown one</SyntheticTxExtension></TxDtls>
+          <TxDtls><Refs><InstrId>INSTR-2</InstrId><UETR>123e4567-e89b-12d3-a456-426614174000</UETR></Refs><Amt Ccy="EUR">7.3400</Amt><RltdAgts><CdtrAgt><FinInstnId><BICFI>FOOBARXX</BICFI></FinInstnId></CdtrAgt></RltdAgts><RmtInf><Strd><CdtrRefInf><Ref>RF18539007547034</Ref></CdtrRefInf></Strd></RmtInf></TxDtls>
+        </NtryDtls><SyntheticEntryExtension xmlns:e="urn:example"><e:Value>retained</e:Value></SyntheticEntryExtension>
+      </Ntry>
+    </Stmt>
+    <SplmtryData><Envlp><Synthetic xmlns="urn:example:supplementary">supplementary value</Synthetic></Envlp></SplmtryData>
+  </BkToCstmrStmt>
+</Document>

@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<!DOCTYPE Document [<!ENTITY xxe SYSTEM "file:///synthetic-do-not-read">]>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.14"><BkToCstmrStmt>&xxe;</BkToCstmrStmt></Document>

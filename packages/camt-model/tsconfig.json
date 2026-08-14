@@ -1,0 +1,12 @@
+{
+  "extends": "../config-typescript/library.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "lib": ["DOM", "ES2022"],
+    "types": ["node", "vitest/globals"],
+    "paths": {
+      "@camttools/secure-ingestion": ["../secure-ingestion/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "tests/**/*.ts"]
+}

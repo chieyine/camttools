@@ -1,0 +1,31 @@
+{
+  "name": "@camttools/workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node node_modules/vite/bin/vite.js build",
+    "dev": "node node_modules/vite/bin/vite.js --port 4173",
+    "lint": "../../node_modules/.bin/tsc --noEmit",
+    "preview": "node node_modules/vite/bin/vite.js preview --port 4173",
+    "typecheck": "../../node_modules/.bin/tsc --noEmit",
+    "test": "../../node_modules/.bin/vitest run"
+  },
+  "dependencies": {
+    "@camttools/camt-model": "workspace:*",
+    "@camttools/camt-profiles": "workspace:*",
+    "@camttools/camt-validation": "workspace:*",
+    "@camttools/camt-export": "workspace:*",
+    "@camttools/camt-transform": "workspace:*",
+    "@camttools/runtime-config": "workspace:*",
+    "@camttools/secure-ingestion": "workspace:*",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.1",
+    "vite": "8.1.0"
+  }
+}

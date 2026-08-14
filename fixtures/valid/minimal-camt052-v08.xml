@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.052.001.08"><BkToCstmrAcctRpt><GrpHdr><MsgId>GOLDEN-052</MsgId></GrpHdr><Rpt><Id>REPORT-1</Id><Acct><Id><Othr><Id>0000456</Id></Othr></Id><Ccy>GBP</Ccy></Acct></Rpt></BkToCstmrAcctRpt></Document>

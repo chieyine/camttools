@@ -1,0 +1,35 @@
+{
+  "name": "camttools",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.24.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node scripts/run-workspaces.mjs build",
+    "dev": "turbo run dev",
+    "lint": "node scripts/lint.mjs && node scripts/run-workspaces.mjs lint",
+    "typecheck": "node scripts/run-workspaces.mjs typecheck",
+    "test": "node scripts/run-workspaces.mjs test",
+    "turbo:build": "turbo run build",
+    "turbo:typecheck": "turbo run typecheck",
+    "check:boundaries": "node scripts/check-boundaries.mjs",
+    "check:schemas": "node scripts/validate-schema-checksums.mjs",
+    "check:workspace": "node scripts/verify-workspace-boundary.mjs",
+    "check:launch": "node scripts/check-launch.mjs",
+    "check:a11y": "node scripts/check-accessibility.mjs",
+    "check:release-policy": "node scripts/check-release-policy.mjs",
+    "check:content": "node --experimental-strip-types scripts/check-public-content.mjs",
+    "check:readme-capabilities": "node scripts/check-readme-capabilities.mjs",
+    "benchmark:ingestion": "node node_modules/vitest/vitest.mjs run packages/camt-model/tests/benchmark.test.ts --config packages/camt-model/vitest.config.ts --reporter=verbose",
+    "test:browser": "node scripts/browser-smoke.mjs",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm check:boundaries && pnpm check:schemas && pnpm check:workspace && pnpm check:launch && pnpm check:readme-capabilities"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.0",
+    "turbo": "2.8.0",
+    "typescript": "5.9.3",
+    "vitest": "4.0.17"
+  }
+}

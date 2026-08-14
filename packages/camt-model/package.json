@@ -1,0 +1,16 @@
+{
+  "name": "@camttools/camt-model",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "build": "../../node_modules/.bin/tsc --noEmit",
+    "lint": "../../node_modules/.bin/tsc --noEmit",
+    "typecheck": "../../node_modules/.bin/tsc --noEmit",
+    "test": "../../node_modules/.bin/vitest run"
+  },
+  "dependencies": {
+    "@camttools/secure-ingestion": "workspace:*"
+  }
+}

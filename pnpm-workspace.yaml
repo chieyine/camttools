@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+
+onlyBuiltDependencies: []
+
+# Rolldown publishes native bindings for every supported CI/runtime target in this
+# workspace. Exclude its emergency WASI fallback so a fresh, unused transitive
+# runtime cannot bypass the repository's minimum-release-age policy.
+ignoredOptionalDependencies:
+  - '@rolldown/binding-wasm32-wasi'
