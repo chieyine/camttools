@@ -1,4 +1,5 @@
 import { type KeyboardEvent as ReactKeyboardEvent, useCallback, useDeferredValue, useEffect, useRef, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { SourceDialog } from "./components/SourceDialog";
 import { WorkspaceTabPanel } from "./components/WorkspaceTabPanel";
 import type { ReconciliationResult } from "@camttools/camt-validation";
@@ -133,5 +134,6 @@ export function App() {
     </section>
     {source ? <SourceDialog title={source.title} xml={source.xml} onClose={() => setSource(undefined)} /> : null}
     <footer><span>Read-only viewer enabled · Editing and XSD validation disabled · Release {releaseMetadata.version} ({releaseMetadata.channel})</span><span>Shortcuts: Ctrl/Cmd+O open · Ctrl/Cmd+F search · Ctrl/Cmd+S exports · Alt+1–9 views</span></footer>
+    <Analytics />
   </main>;
 }
