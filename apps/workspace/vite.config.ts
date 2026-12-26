@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react";
 const csp = [
   "default-src 'self'",
   "base-uri 'none'",
-  "connect-src 'self'",
+  "connect-src 'self' https://va.vercel-scripts.com",
   "font-src 'self'",
   "form-action 'none'",
   "frame-ancestors https://camttools.com",

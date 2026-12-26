@@ -12,13 +12,14 @@
     "test": "../../node_modules/.bin/vitest run"
   },
   "dependencies": {
+    "@camttools/camt-export": "workspace:*",
     "@camttools/camt-model": "workspace:*",
     "@camttools/camt-profiles": "workspace:*",
-    "@camttools/camt-validation": "workspace:*",
-    "@camttools/camt-export": "workspace:*",
     "@camttools/camt-transform": "workspace:*",
+    "@camttools/camt-validation": "workspace:*",
     "@camttools/runtime-config": "workspace:*",
     "@camttools/secure-ingestion": "workspace:*",
+    "@vercel/analytics": "2.0.1",
     "react": "19.2.7",
     "react-dom": "19.2.7"
   },
