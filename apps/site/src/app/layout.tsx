@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/next";
 import { releaseMetadata } from "../lib/release";
 import "./styles.css";
 
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
           <div><strong>CAMT Tools</strong><p>Independent CAMT tooling. Not affiliated with ISO, Swift, or any bank.</p><small>Release {releaseMetadata.version} · {releaseMetadata.channel}</small></div>
           <nav aria-label="Footer"><Link href="/about">About</Link><Link href="/privacy">Privacy</Link><Link href="/cookies">Cookies</Link><Link href="/security">Security</Link><Link href="/terms">Terms</Link><Link href="/contact">Contact</Link><Link href="/changelog">Changelog</Link></nav>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
